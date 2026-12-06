@@ -1,0 +1,11 @@
+[gd_scene load_steps=3 format=3 uid="uid://du8o288i6y5d7"]
+
+[ext_resource type="Texture2D" uid="uid://jxghtesf6usv" path="res://img/old_helthpanelofhealth.png" id="1_yhofg"]
+[ext_resource type="Script" uid="uid://bhj8qcxpgwpkw" path="res://zdorowie.gd" id="2_qfvwd"]
+
+[node name="zdorowie" type="TextureRect"]
+visible = false
+offset_right = 40.0
+offset_bottom = 40.0
+texture = ExtResource("1_yhofg")
+script = ExtResource("2_qfvwd")
